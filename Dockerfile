@@ -1,4 +1,4 @@
-FROM ubuntu:xenial-20210804
+FROM ubuntu:26.04
 
 COPY requirements.txt /requirements.txt
 
